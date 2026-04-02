@@ -21,3 +21,8 @@ dev/
 
 # Results file
 results.tsv
+
+node_modules/
+.venv/
+*.pyc
+.next/
